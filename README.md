@@ -1,0 +1,16 @@
+# Блогикум. Часть 1
+
+Стартовые файлы задания: вёрстка в `html/`, автотесты и зависимости. Django-проект `blogicum/` нужно создать самостоятельно.
+
+Используйте Python 3.12 и зависимости из `requirements.txt` (Django 5.1.1). Виртуальное окружение создавайте командой `python3.12 -m venv venv` на macOS/Linux или `py -3.12 -m venv venv` на Windows.
+
+После активации окружения проверьте `python --version` и выполните `python -m pip install -r requirements.txt`. Команда `python -m pytest` проверяет готовое решение первой части; до выполнения задания тесты не проходят.
+
+## Как запустить
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python blogicum/manage.py runserver
+```
